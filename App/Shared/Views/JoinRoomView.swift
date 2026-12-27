@@ -25,10 +25,14 @@ public struct JoinRoomView: View {
 
     private var headerSection: some View {
         VStack(alignment: .leading, spacing: 8) {
-            HStack(spacing: 10) {
-                Image(systemName: "lock.shield.fill")
-                    .font(.system(size: 28, weight: .semibold))
-                    .foregroundStyle(.tint)
+            HStack(spacing: 14) {
+                Image("BrandIcon")
+                    .resizable()
+                    .interpolation(.high)
+                    .scaledToFit()
+                    .frame(width: 52, height: 52)
+                    .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
+                    .shadow(color: .black.opacity(0.18), radius: 6, y: 2)
                 VStack(alignment: .leading, spacing: 2) {
                     Text("混合后量子 P2P 加密聊天室")
                         .font(.title2.weight(.semibold))

@@ -14,6 +14,7 @@
 		17D0E67C3E3A3E388A3446D2 /* KeyChangeAlertView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03327831222B5832D725E57B /* KeyChangeAlertView.swift */; };
 		18BC5E23D8E21E14D899386D /* KeychainAdapterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D818469404B117923F06C36 /* KeychainAdapterTests.swift */; };
 		24D0C041E2E3B53A460C63BA /* ChatRoomApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B828124A2C7A74C3E1A3C21 /* ChatRoomApp.swift */; };
+		26867F6F86749467D87F7164 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C9DFA3D3D63656C5CB13DA3E /* Assets.xcassets */; };
 		292857D17DB6142D2055F56F /* ChatRoomViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D7B83E37F96641C34760B58 /* ChatRoomViewModel.swift */; };
 		40F3AC2D64725930CDAAF21A /* AppEntitlements.plist in Resources */ = {isa = PBXBuildFile; fileRef = 1AD76E81BFAB98BDD39FF4CD /* AppEntitlements.plist */; };
 		42AADB8DE8689632F7EBB702 /* ChatTransport in Frameworks */ = {isa = PBXBuildFile; productRef = 7D245DE3D2D00BE4695E9858 /* ChatTransport */; };
@@ -51,6 +52,7 @@
 		F40E29A99359019C76C63526 /* RelayWireContract in Frameworks */ = {isa = PBXBuildFile; productRef = 2503C2B6A78FCA31520EF679 /* RelayWireContract */; };
 		F6416BB2B40E0DED004FBC65 /* KeychainTrustStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EDDE9B85F33BA4329944D8E /* KeychainTrustStore.swift */; };
 		FC1E1CC870104805A1CA275B /* AppScaffoldTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39C0E12F1836FFA4734A944D /* AppScaffoldTests.swift */; };
+		FC26A2833A66AA4B90F87CB3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C9DFA3D3D63656C5CB13DA3E /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -81,6 +83,7 @@
 		9BA0C37B0812309508BEC24F /* QRCodeGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QRCodeGenerator.swift; sourceTree = "<group>"; };
 		A3BB30C13FEF468B37AAAD9A /* ChatRoomApp-iOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = "ChatRoomApp-iOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		BD1BE7ACA306321E9B6AE03B /* ChatRoom */ = {isa = PBXFileReference; lastKnownFileType = folder; name = ChatRoom; path = ..; sourceTree = SOURCE_ROOT; };
+		C9DFA3D3D63656C5CB13DA3E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		CC31F90B07495F239915A7F9 /* SecurityLabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecurityLabView.swift; sourceTree = "<group>"; };
 		CEACFD32BD3007B69D6E0826 /* KeychainKeyStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainKeyStore.swift; sourceTree = "<group>"; };
 		D138DE465667DB50F2967D2F /* ChatRoomView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatRoomView.swift; sourceTree = "<group>"; };
@@ -196,6 +199,14 @@
 			name = Packages;
 			sourceTree = "<group>";
 		};
+		C920EE13F0E9F28AF4E2D409 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				C9DFA3D3D63656C5CB13DA3E /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
 		DB5FF0101B80B98747AE967F /* Tests */ = {
 			isa = PBXGroup;
 			children = (
@@ -210,6 +221,7 @@
 			isa = PBXGroup;
 			children = (
 				7B828124A2C7A74C3E1A3C21 /* ChatRoomApp.swift */,
+				C920EE13F0E9F28AF4E2D409 /* Resources */,
 				58BFBA773E73622F52B5AAFF /* Storage */,
 				AD6E789F67D2F80450882C0E /* Support */,
 				426222BB11391D7488D39BBC /* ViewModels */,
@@ -340,6 +352,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				95BA6C2DD4871DB45B3B4FBA /* AppEntitlements.plist in Resources */,
+				FC26A2833A66AA4B90F87CB3 /* Assets.xcassets in Resources */,
 				53E871CD0C6E3C8379B3421F /* Info-macOS.plist in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -349,6 +362,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				40F3AC2D64725930CDAAF21A /* AppEntitlements.plist in Resources */,
+				26867F6F86749467D87F7164 /* Assets.xcassets in Resources */,
 				5A0A702B541C6DD520BA1F9A /* Info-iOS.plist in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -459,6 +473,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
@@ -599,6 +614,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";

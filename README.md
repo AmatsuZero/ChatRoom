@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/assets/app-icon-rounded.png" width="128" height="128" alt="ChatRoom App Icon" />
+</p>
+
 # ChatRoom — 模块化 Apple 原生混合后量子 P2P 加密聊天室（macOS 26+ / iOS 26+）
 
 **ChatRoom** 是一个围绕“最大化降低聊天数据在发送端、传输过程、中间服务与接收端四个环节的泄漏风险”设计的模块化端到端加密聊天室原型。本项目**绝不宣称“绝对安全”**，而是将全部安全边界收敛为可执行、可重复运行的自动化测试、命令行重放演练（`security-drill`）以及原生应用内置的交互式 **Security Lab（安全边界验证台）**。

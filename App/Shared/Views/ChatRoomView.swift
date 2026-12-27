@@ -42,7 +42,7 @@ public struct ChatRoomView: View {
             }
         }
         .sheet(isPresented: $viewModel.showingSecurityLab) {
-            SecurityLabPlaceholderSheet(viewModel: viewModel)
+            SecurityLabView(viewModel: viewModel)
         }
     }
 
@@ -405,36 +405,5 @@ private struct MessageBubbleView: View {
 
             if !message.isOutgoing { Spacer(minLength: 48) }
         }
-    }
-}
-
-private struct SecurityLabPlaceholderSheet: View {
-    @Bindable var viewModel: ChatRoomViewModel
-    @Environment(\.dismiss) private var dismiss
-
-    var body: some View {
-        NavigationStack {
-            VStack(spacing: 16) {
-                Image(systemName: "waveform.path.ecg.rectangle")
-                    .font(.system(size: 42))
-                    .foregroundStyle(.tint)
-                Text("Security Lab 安全边界验证台")
-                    .font(.title3.weight(.semibold))
-                Text("完整交互式验证台（V2 中继窥探流、V3/V4 一键攻防触发、V5 前向保密自检、V6 沙箱零残留扫描与 V7 诚实边界卡片）将在 M5 里程碑接入。")
-                    .font(.subheadline)
-                    .foregroundStyle(.secondary)
-                    .multilineTextAlignment(.center)
-                    .frame(maxWidth: 400)
-            }
-            .padding(28)
-            .toolbar {
-                ToolbarItem(placement: .confirmationAction) {
-                    Button("关闭") { dismiss() }
-                }
-            }
-        }
-        #if os(macOS)
-        .frame(minWidth: 500, minHeight: 340)
-        #endif
     }
 }

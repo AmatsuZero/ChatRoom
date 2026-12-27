@@ -7,17 +7,21 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0A4B0014A1F0E2E095DCC292 /* SecurityLabViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35463D3ADCD7F729A7C5B2A1 /* SecurityLabViewModel.swift */; };
 		0A71E2FC699954BC86CEA9F4 /* ChatRoomEngine in Frameworks */ = {isa = PBXBuildFile; productRef = 9D0D38923D887194864EF0CE /* ChatRoomEngine */; };
 		0DA3DB4C35750FE198576530 /* RelayWireContract in Frameworks */ = {isa = PBXBuildFile; productRef = 98BE2FCD5D21A17626435A33 /* RelayWireContract */; };
 		10578D6644C3F30B939C1201 /* ChatCryptoCore in Frameworks */ = {isa = PBXBuildFile; productRef = E48DC4983B938F6CA2EA6CC7 /* ChatCryptoCore */; };
 		17D0E67C3E3A3E388A3446D2 /* KeyChangeAlertView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03327831222B5832D725E57B /* KeyChangeAlertView.swift */; };
+		18BC5E23D8E21E14D899386D /* KeychainAdapterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D818469404B117923F06C36 /* KeychainAdapterTests.swift */; };
 		24D0C041E2E3B53A460C63BA /* ChatRoomApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B828124A2C7A74C3E1A3C21 /* ChatRoomApp.swift */; };
 		292857D17DB6142D2055F56F /* ChatRoomViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D7B83E37F96641C34760B58 /* ChatRoomViewModel.swift */; };
 		40F3AC2D64725930CDAAF21A /* AppEntitlements.plist in Resources */ = {isa = PBXBuildFile; fileRef = 1AD76E81BFAB98BDD39FF4CD /* AppEntitlements.plist */; };
 		42AADB8DE8689632F7EBB702 /* ChatTransport in Frameworks */ = {isa = PBXBuildFile; productRef = 7D245DE3D2D00BE4695E9858 /* ChatTransport */; };
 		45423A1B1968E7531973788F /* KeychainKeyStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEACFD32BD3007B69D6E0826 /* KeychainKeyStore.swift */; };
 		466A5324C06473F5ADFC787D /* ChatRoomView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D138DE465667DB50F2967D2F /* ChatRoomView.swift */; };
+		47F9341B25261BA0D59DBA0E /* SecurityLabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC31F90B07495F239915A7F9 /* SecurityLabView.swift */; };
 		4AFD8E014415C0E556F492F7 /* ChatTransport in Frameworks */ = {isa = PBXBuildFile; productRef = F7CC40F830A587A46E04DA3E /* ChatTransport */; };
+		53AC1C1FFE1E9F48D94582D4 /* SecurityLabViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35463D3ADCD7F729A7C5B2A1 /* SecurityLabViewModel.swift */; };
 		53E871CD0C6E3C8379B3421F /* Info-macOS.plist in Resources */ = {isa = PBXBuildFile; fileRef = E1FEC0107033C515B7AE392A /* Info-macOS.plist */; };
 		5A0A702B541C6DD520BA1F9A /* Info-iOS.plist in Resources */ = {isa = PBXBuildFile; fileRef = 58E8451AE4840DD24B6E7218 /* Info-iOS.plist */; };
 		5BF9B3E3E1A23889864A2765 /* ChatRoomEngine in Frameworks */ = {isa = PBXBuildFile; productRef = CE94D36B41C28198EFA53C68 /* ChatRoomEngine */; };
@@ -35,8 +39,10 @@
 		95BA6C2DD4871DB45B3B4FBA /* AppEntitlements.plist in Resources */ = {isa = PBXBuildFile; fileRef = 1AD76E81BFAB98BDD39FF4CD /* AppEntitlements.plist */; };
 		97770BB913AFF50A5C51D3A9 /* ChatCryptoCore in Frameworks */ = {isa = PBXBuildFile; productRef = 850DC8184732D3CF353BA60F /* ChatCryptoCore */; };
 		9DEA766762A26C8A81B35EA3 /* SafetyNumberSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 270E92029BD04A95195EF91C /* SafetyNumberSheet.swift */; };
+		A77190F066CC234492EE60B3 /* SecurityLabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC31F90B07495F239915A7F9 /* SecurityLabView.swift */; };
 		AAD6BF70018478235D70EC01 /* QRCodeGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BA0C37B0812309508BEC24F /* QRCodeGenerator.swift */; };
 		AB41F0D0F4DF456865A64229 /* ChatRoomApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B828124A2C7A74C3E1A3C21 /* ChatRoomApp.swift */; };
+		C9175A6366BC292184F2885B /* EndpointZeroPersistenceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 518E6B2B9A6CF8624FFA1834 /* EndpointZeroPersistenceTests.swift */; };
 		CAD7903F7DB27C2934C4C989 /* QRCodeGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BA0C37B0812309508BEC24F /* QRCodeGenerator.swift */; };
 		D9BAF7D9444ADB1600FE2AFC /* JoinRoomView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1C605382068EB067DC9EEFD /* JoinRoomView.swift */; };
 		DBD6C603E8956E38313833A3 /* JoinRoomView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1C605382068EB067DC9EEFD /* JoinRoomView.swift */; };
@@ -64,14 +70,18 @@
 		1AD76E81BFAB98BDD39FF4CD /* AppEntitlements.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = AppEntitlements.plist; sourceTree = "<group>"; };
 		250F5148959825ECC84B1027 /* ChatRoomAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ChatRoomAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		270E92029BD04A95195EF91C /* SafetyNumberSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafetyNumberSheet.swift; sourceTree = "<group>"; };
+		35463D3ADCD7F729A7C5B2A1 /* SecurityLabViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecurityLabViewModel.swift; sourceTree = "<group>"; };
 		39C0E12F1836FFA4734A944D /* AppScaffoldTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppScaffoldTests.swift; sourceTree = "<group>"; };
 		405302D40B603865B31C0FA4 /* PrivacyBlurOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyBlurOverlay.swift; sourceTree = "<group>"; };
+		518E6B2B9A6CF8624FFA1834 /* EndpointZeroPersistenceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EndpointZeroPersistenceTests.swift; sourceTree = "<group>"; };
 		58E8451AE4840DD24B6E7218 /* Info-iOS.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "Info-iOS.plist"; sourceTree = "<group>"; };
 		58F20A4D6E0FD617B4C44097 /* ChatRoomApp-macOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "ChatRoomApp-macOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		7B828124A2C7A74C3E1A3C21 /* ChatRoomApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatRoomApp.swift; sourceTree = "<group>"; };
+		7D818469404B117923F06C36 /* KeychainAdapterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainAdapterTests.swift; sourceTree = "<group>"; };
 		9BA0C37B0812309508BEC24F /* QRCodeGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QRCodeGenerator.swift; sourceTree = "<group>"; };
 		A3BB30C13FEF468B37AAAD9A /* ChatRoomApp-iOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = "ChatRoomApp-iOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		BD1BE7ACA306321E9B6AE03B /* ChatRoom */ = {isa = PBXFileReference; lastKnownFileType = folder; name = ChatRoom; path = ..; sourceTree = SOURCE_ROOT; };
+		CC31F90B07495F239915A7F9 /* SecurityLabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecurityLabView.swift; sourceTree = "<group>"; };
 		CEACFD32BD3007B69D6E0826 /* KeychainKeyStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainKeyStore.swift; sourceTree = "<group>"; };
 		D138DE465667DB50F2967D2F /* ChatRoomView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatRoomView.swift; sourceTree = "<group>"; };
 		E1C605382068EB067DC9EEFD /* JoinRoomView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JoinRoomView.swift; sourceTree = "<group>"; };
@@ -120,6 +130,7 @@
 			isa = PBXGroup;
 			children = (
 				0D7B83E37F96641C34760B58 /* ChatRoomViewModel.swift */,
+				35463D3ADCD7F729A7C5B2A1 /* SecurityLabViewModel.swift */,
 			);
 			path = ViewModels;
 			sourceTree = "<group>";
@@ -161,6 +172,7 @@
 				03327831222B5832D725E57B /* KeyChangeAlertView.swift */,
 				405302D40B603865B31C0FA4 /* PrivacyBlurOverlay.swift */,
 				270E92029BD04A95195EF91C /* SafetyNumberSheet.swift */,
+				CC31F90B07495F239915A7F9 /* SecurityLabView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -188,6 +200,8 @@
 			isa = PBXGroup;
 			children = (
 				39C0E12F1836FFA4734A944D /* AppScaffoldTests.swift */,
+				518E6B2B9A6CF8624FFA1834 /* EndpointZeroPersistenceTests.swift */,
+				7D818469404B117923F06C36 /* KeychainAdapterTests.swift */,
 			);
 			path = Tests;
 			sourceTree = "<group>";
@@ -347,6 +361,8 @@
 			buildActionMask = 2147483647;
 			files = (
 				FC1E1CC870104805A1CA275B /* AppScaffoldTests.swift in Sources */,
+				C9175A6366BC292184F2885B /* EndpointZeroPersistenceTests.swift in Sources */,
+				18BC5E23D8E21E14D899386D /* KeychainAdapterTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -364,6 +380,8 @@
 				E8C5BC6D755AFD4FA9320B5F /* PrivacyBlurOverlay.swift in Sources */,
 				CAD7903F7DB27C2934C4C989 /* QRCodeGenerator.swift in Sources */,
 				9DEA766762A26C8A81B35EA3 /* SafetyNumberSheet.swift in Sources */,
+				A77190F066CC234492EE60B3 /* SecurityLabView.swift in Sources */,
+				0A4B0014A1F0E2E095DCC292 /* SecurityLabViewModel.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -381,6 +399,8 @@
 				8D870BDB3E836CC679EAC7D9 /* PrivacyBlurOverlay.swift in Sources */,
 				AAD6BF70018478235D70EC01 /* QRCodeGenerator.swift in Sources */,
 				89B4E1F66C1C4424147B2B6B /* SafetyNumberSheet.swift in Sources */,
+				47F9341B25261BA0D59DBA0E /* SecurityLabView.swift in Sources */,
+				53AC1C1FFE1E9F48D94582D4 /* SecurityLabViewModel.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -411,7 +431,7 @@
 				MACOSX_DEPLOYMENT_TARGET = 26.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.chatroom.app.tests;
 				SDKROOT = macosx;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ChatRoomApp-macOS.app/Contents/MacOS/ChatRoomApp-macOS";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ChatRoomApp.app/Contents/MacOS/ChatRoomApp";
 			};
 			name = Release;
 		};
@@ -431,7 +451,7 @@
 				MACOSX_DEPLOYMENT_TARGET = 26.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.chatroom.app.tests;
 				SDKROOT = macosx;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ChatRoomApp-macOS.app/Contents/MacOS/ChatRoomApp-macOS";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ChatRoomApp.app/Contents/MacOS/ChatRoomApp";
 			};
 			name = Debug;
 		};

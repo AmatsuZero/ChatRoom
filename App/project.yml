@@ -105,6 +105,8 @@ targets:
         CODE_SIGN_STYLE: Manual
         CODE_SIGN_IDENTITY: "-"
         DEVELOPMENT_TEAM: ""
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/ChatRoomApp.app/Contents/MacOS/ChatRoomApp"
+        BUNDLE_LOADER: "$(TEST_HOST)"
 
 schemes:
   ChatRoomApp-macOS:

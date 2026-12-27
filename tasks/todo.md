@@ -130,17 +130,17 @@
 
 ## M5: Security Lab 可视化验证台、V6/V7 验收与交付文档
 
-- [ ] Task M5.1: 实现交互式 `SecurityLabView`（集成 V2–V7 全部演示与自检）
+- [x] Task M5.1: 实现交互式 `SecurityLabView`（集成 V2–V7 全部演示与自检）
   - Acceptance: 连接本地 `--enable-security-lab` 中继时可实时查看服务端窥探日志（V2）、一键触发 MITM / 1-bit 篡改 / 重放（V3/V4）；内置「前向保密自检（V5，输出 `0/4`）」、「扫描本机沙箱残留（V6，输出 `0` 处明文残留）」按钮与诚实三层安全边界卡片（V7）。
   - Verify: `xcodebuild -project App/ChatRoomApp.xcodeproj -scheme ChatRoomApp-macOS -destination 'platform=macOS' build && xcodebuild -project App/ChatRoomApp.xcodeproj -scheme ChatRoomApp-iOS -destination 'platform=iOS Simulator,name=iPhone 18 Pro' build`
   - Files: `App/Shared/Views/SecurityLabView.swift`, `App/Shared/ViewModels/SecurityLabViewModel.swift`, `App/Shared/Views/ChatRoomView.swift`
 
-- [ ] Task M5.2: 编写原生端存储隔离与 V6 终端零落盘自动化测试
+- [x] Task M5.2: 编写原生端存储隔离与 V6 终端零落盘自动化测试
   - Acceptance: `KeychainAdapterTests` 验证 `alice`/`bob` 双 profile 完全隔离；`EndpointZeroPersistenceTests` 在完成带特征词对话并执行 `destroySession()` 后扫描沙箱临时目录、Documents、Caches 与 `UserDefaults`，断言特征词残留为 `0`。
   - Verify: `xcodebuild -project App/ChatRoomApp.xcodeproj -scheme ChatRoomApp-macOS -destination 'platform=macOS' test`
   - Files: `App/Tests/KeychainAdapterTests.swift`, `App/Tests/EndpointZeroPersistenceTests.swift`
 
-- [ ] Task M5.3: 编写根目录 `README.md` 并执行 V1 全量验收门禁（C5）
+- [x] Task M5.3: 编写根目录 `README.md` 并执行 V1 全量验收门禁（C5）
   - Acceptance: `README.md` 说明模块架构、构建与启动命令、macOS 双开联调步骤以及 V1–V7 可复现验证指南；全量测试与演练脚本 100% 通过且无编译警告。
   - Verify: `swift test && swift run security-drill --scenario all && xcodebuild -project App/ChatRoomApp.xcodeproj -scheme ChatRoomApp-macOS -destination 'platform=macOS' test && xcodebuild -project App/ChatRoomApp.xcodeproj -scheme ChatRoomApp-iOS -destination 'platform=iOS Simulator,name=iPhone 18 Pro' build`
   - Files: `README.md`

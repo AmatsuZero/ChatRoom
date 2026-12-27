@@ -6,7 +6,8 @@
 
 **ChatRoom** 是一个围绕“最大化降低聊天数据在发送端、传输过程、中间服务与接收端四个环节的泄漏风险”设计的模块化端到端加密聊天室原型。本项目**绝不宣称“绝对安全”**，而是将全部安全边界收敛为可执行、可重复运行的自动化测试、命令行重放演练（`security-drill`）以及原生应用内置的交互式 **Security Lab（安全边界验证台）**。
 
-详细安全威胁建模、攻击面分析与 4 张 Mermaid 架构图见 [docs/p2p-encrypted-chatroom-security-design.md](docs/p2p-encrypted-chatroom-security-design.md)，各模块规范见 [spec/capability-map.md](spec/capability-map.md)。
+- **面向所有读者的科普与调研文档**：请访问 **[GitHub Wiki 文档中心](https://github.com/AmatsuZero/ChatRoom/wiki)**（零密码学基础可读，涵盖端到端加密原理、蓝牙去中心化与原生方案调研对比、后量子加密解析、安全边界全景与术语速查表）。
+- **工程白皮书与模块规范**：详细安全威胁建模与 Mermaid 流程图见 [docs/p2p-encrypted-chatroom-security-design.md](docs/p2p-encrypted-chatroom-security-design.md)，各模块契约见 [spec/capability-map.md](spec/capability-map.md)。
 
 ---
 
